@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="bg">
+  <head>
+    <script src="script.js"></script>
+    <meta charset="UTF-8" />
+    <meta name="description" content="Галерия на ресторант Примерна." />
+    <title>Галерия</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Галерия</h1>
+    </header>
+
+    <nav>
+      <a href="index.html">Начало</a>
+      <a href="za-nas.html">За нас</a>
+      <a href="menu.html">Меню</a>
+      <a href="novini.html">Новини</a>
+      <a href="galeria.html">Галерия</a>
+      <a href="kontakti.html">Контакти</a>
+    </nav>
+
+    <main>
+      <div class="gallery">
+        <img
+          src="snimki/qstie1.jpg"
+          alt="Ястие 1"
+          onclick="enlargeImage(this)"
+        />
+        <img
+          src="snimki/qstie2.jpg"
+          alt="Ястие 2"
+          onclick="enlargeImage(this)"
+        />
+        <img
+          src="snimki/qstie3.jpg"
+          alt="Ястие 3"
+          onclick="enlargeImage(this)"
+        />
+        <img
+          src="snimki/qstie4.jpg"
+          alt="Ястие 4"
+          onclick="enlargeImage(this)"
+        />
+        <img
+          src="snimki/qstie5.jpg"
+          alt="Ястие 5"
+          onclick="enlargeImage(this)"
+        />
+        <img
+          src="snimki/qstie6.jpg"
+          alt="Ястие 6"
+          onclick="enlargeImage(this)"
+        />
+      </div>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 Ресторант Примерна</p>
+      <a href="index.html">Начало</a> | <a href="menu.html">Меню</a> |
+      <a href="kontakti.html">Контакти</a>
+    </footer>
+    <div id="topBtn" onclick="scrollToTop()">↑</div>
+    <script src="script.js"></script>
+  </body>
+</html>

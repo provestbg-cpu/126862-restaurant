@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="bg">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="description" content="Меню на ресторант Примерна." />
+    <title>Меню</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Меню</h1>
+    </header>
+
+    <nav>
+      <a href="index.html">Начало</a>
+      <a href="za-nas.html">За нас</a>
+      <a href="menu.html">Меню</a>
+      <a href="novini.html">Новини</a>
+      <a href="galeria.html">Галерия</a>
+      <a href="kontakti.html">Контакти</a>
+    </nav>
+
+    <main>
+      <h2>Нашите специалитети</h2>
+
+      <button onclick="filterMenu('all')">Всички</button>
+      <button onclick="filterMenu('salad')">Салати</button>
+      <button onclick="filterMenu('main')">Основни</button>
+      <button onclick="filterMenu('dessert')">Десерти</button>
+
+      <table>
+        <tr>
+          <th>Ястие</th>
+          <th>Описание</th>
+          <th>Цена</th>
+        </tr>
+        <tr class="menu-item salad">
+          <td>Шопска салата</td>
+          <td>Домати, краставици, сирене</td>
+          <td>8.90 лв.</td>
+        </tr>
+        <tr class="menu-item main">
+          <td>Кавърма</td>
+          <td>Свинско месо със зеленчуци</td>
+          <td>14.90 лв.</td>
+        </tr>
+        <tr class="menu-item main">
+          <td>Баница</td>
+          <td>Домашно приготвена</td>
+          <td>5.50 лв.</td>
+        </tr>
+      </table>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 Ресторант Примерна</p>
+      <a href="index.html">Начало</a> | <a href="menu.html">Меню</a> |
+      <a href="kontakti.html">Контакти</a>
+    </footer>
+    <div id="topBtn" onclick="scrollToTop()">↑</div>
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="bg">
+  <head>
+    <script src="script.js"></script>
+    <meta charset="UTF-8" />
+    <meta name="description" content="Контакти на ресторант Примерна." />
+    <title>Контакти</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Контакти</h1>
+    </header>
+
+    <nav>
+      <a href="index.html">Начало</a>
+      <a href="za-nas.html">За нас</a>
+      <a href="menu.html">Меню</a>
+      <a href="novini.html">Новини</a>
+      <a href="galeria.html">Галерия</a>
+      <a href="kontakti.html">Контакти</a>
+    </nav>
+
+    <main>
+      <h2>Свържете се с нас</h2>
+
+      <p>Адрес: гр. Варна, ул. Примерна 1</p>
+      <p>Телефон: 0000 0000 0000</p>
+      <p>Email: 126862@students.ue-varna.bg</p>
+
+      <h3>Форма за контакт</h3>
+
+      <form onsubmit="confirmSubmit(event)">
+        <label>Име:</label>
+        <input type="text" required />
+
+        <label>Email:</label>
+        <input type="email" required />
+
+        <label>Съобщение:</label>
+        <textarea rows="5" required></textarea>
+
+        <button type="submit">Изпрати</button>
+      </form>
+
+      <h3>Намерете ни на картата</h3>
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18..."
+        width="50%"
+        height="300"
+        style="border: 0"
+        allowfullscreen=""
+        loading="lazy"
+      >
+      </iframe>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 Ресторант Примерна</p>
+      <a href="index.html">Начало</a> | <a href="menu.html">Меню</a> |
+      <a href="kontakti.html">Контакти</a>
+    </footer>
+    <div id="topBtn" onclick="scrollToTop()">↑</div>
+    <script src="script.js"></script>
+  </body>
+</html>
